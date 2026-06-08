@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+server/.env
+server/storage/
+client/config.json
+.pibox-state.json
+.DS_Store
